@@ -15,3 +15,4 @@
     *   Implies bitand/or/xor might set VF to internal flag state from previous instructions?
 *   <https://tobiasvl.github.io/blog/write-a-chip-8-emulator/>
     *   Documents lots of instruction ambiguity / variance between systems
+*   <https://www.hpcalc.org/hp48/games/chip/>
