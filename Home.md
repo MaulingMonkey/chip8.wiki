@@ -10,3 +10,6 @@
     *   <https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Instruction-Set> (useful corrections/errata!)
     *   <https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Technical-Reference>
     *   <https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908>
+*   <https://laurencescotford.com/chip-8-on-the-cosmac-vip-arithmetic-and-logic-instructions/>
+    *   Clarifies VF errata
+    *   Implies bitand/or/xor might set VF to internal flag state from previous instructions?
