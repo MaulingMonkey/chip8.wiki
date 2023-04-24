@@ -13,3 +13,5 @@
 *   <https://laurencescotford.com/chip-8-on-the-cosmac-vip-arithmetic-and-logic-instructions/>
     *   Clarifies VF errata
     *   Implies bitand/or/xor might set VF to internal flag state from previous instructions?
+*   <https://tobiasvl.github.io/blog/write-a-chip-8-emulator/>
+    *   Documents lots of instruction ambiguity / variance between systems
